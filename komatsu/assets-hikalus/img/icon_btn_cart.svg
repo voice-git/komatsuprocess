@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50.914" height="49.711" viewBox="0 0 50.914 49.711">
+  <defs>
+    <filter id="パス_35565" x="0" y="0" width="50.914" height="41.703" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="パス_35566" x="3.618" y="24.33" width="25.379" height="25.382" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-2"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <filter id="パス_35567" x="15.292" y="24.33" width="25.378" height="25.382" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur-3"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="グループ_1428" data-name="グループ 1428" transform="translate(9.648 6.5)">
+    <g transform="matrix(1, 0, 0, 1, -9.65, -6.5)" filter="url(#パス_35565)">
+      <path id="パス_35565-2" data-name="パス 35565" d="M30.251,8.493h-6.47l-1.349,5.13H0L3.2,25.795H19.224L18.6,28.151H3.837l.8,3.043H20.953l5.173-19.659H30.22l.022,0a1.522,1.522,0,0,0,.009-3.045ZM5.544,22.752l-1.6-6.087H21.629l-1.6,6.087Z" transform="translate(9.65 -1.99)" fill="#fff" stroke="#000" stroke-width="1"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -9.65, -6.5)" filter="url(#パス_35566)">
+      <path id="パス_35566-2" data-name="パス 35566" d="M59.128,400.649a3.191,3.191,0,1,0,3.187,3.191A3.194,3.194,0,0,0,59.128,400.649Z" transform="translate(-42.82 -369.82)" fill="#fff" stroke="#000" stroke-width="1"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -9.65, -6.5)" filter="url(#パス_35567)">
+      <path id="パス_35567-2" data-name="パス 35567" d="M247.257,400.649a3.191,3.191,0,1,0,3.187,3.191A3.194,3.194,0,0,0,247.257,400.649Z" transform="translate(-219.27 -369.82)" fill="#fff" stroke="#000" stroke-width="1"/>
+    </g>
+  </g>
+</svg>
