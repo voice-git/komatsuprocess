@@ -1,0 +1,137 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@300;400;500;600;700&display=swap");
+@media (max-width: 812px) {
+  .pc {
+    display: none !important;
+  }
+}
+
+@media (min-device-width: 812px) {
+  .notdev-tab {
+    display: none !important;
+  }
+}
+
+@media (min-width: 813px) {
+  .sp {
+    display: none !important;
+  }
+}
+
+body.company .other_section {
+  padding: 40px 0 0;
+}
+
+.other_section p {
+  margin-bottom: 0;
+}
+
+.other_section_inr {
+  margin-bottom: 20px;
+}
+
+.other_top_inr {
+  margin-top: 0;
+}
+
+.other_table02 td {
+  border-bottom: solid 1px #000;
+}
+
+.other_table02 td .top {
+  border-top: solid 1px #000;
+}
+
+.other_table02 {
+  color: #000;
+}
+
+footer {
+  border-top: none;
+  color: #000;
+  padding-top: 0;
+  padding-bottom: 0;
+  font-size: inherit;
+  text-align: inherit;
+  margin-top: 120px;
+}
+
+/*---------------------------------------------------------
+	技術開発
+---------------------------------------------------------*/
+.development .other_section {
+  clear: both;
+  border-bottom: solid 1px #555;
+  padding: 80px 0 40px;
+}
+
+.development .other_section a {
+  text-decoration: underline;
+}
+
+.development .red {
+  width: 100%;
+  background-color: #bb0000;
+  margin-top: 30px;
+}
+
+.development .red p {
+  color: #fff;
+}
+
+.development .red p {
+  padding: 5px 10px 5px;
+  margin: 0 0 5px;
+}
+
+.development .red .rlast {
+  margin: 0 0 20px;
+}
+
+.other_table03 {
+  width: 1000px;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 150%;
+  text-align: left;
+  color: #000;
+  background-color: #eee;
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.other_table03 tbody {
+  display: table-row-group;
+}
+
+.other_table03 td {
+  padding: 15px 0 15px;
+  border-bottom: solid 1px #333;
+}
+
+.other_table03 td.top {
+  border-top: solid 1px #333;
+}
+
+.other_table03 td.topg {
+  border-top: solid 1px #333;
+  background-color: #ccc;
+}
+
+.other_table03 td.right {
+  text-align: right;
+}
+
+.other_table03 .t_center {
+  text-align: center;
+}
+
+.other_table03 .t_left {
+  padding-left: 20px;
+}
+
+.other_table03 td.no_bd {
+  border-bottom: none;
+}
+
+/*# sourceMappingURL=company.map */

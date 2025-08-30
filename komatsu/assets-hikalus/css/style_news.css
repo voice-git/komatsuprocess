@@ -1,0 +1,404 @@
+body:after {
+  content: "";
+  width: 100%;
+  height: 100vh;
+  background-image: url(../img_news/hikalus_bg.jpg);
+  background-position: center center;
+  background-size: cover;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+@media screen and (max-width: 559px) {
+  body:after {
+    background-image: url(../img_news/hikalus_bg_sp.jpg);
+  }
+}
+
+.hikalusnews_detail h2 img {
+  display: block;
+  margin: 200px auto 0;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail h2 img {
+    width: 90%;
+    height: auto;
+    margin-top: 100px;
+  }
+}
+
+.hikalusnews_detail .news_content {
+  width: 1100px;
+  margin: 60px auto 0;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 1230px) {
+  .hikalusnews_detail .news_content {
+    width: 90%;
+  }
+}
+
+.hikalusnews_detail .news_content .news_title_wrap {
+  width: 800px;
+  margin: 0 auto;
+  padding: 120px 0 40px;
+  border-bottom: solid 1px #A2A2A2;
+}
+
+@media screen and (max-width: 1230px) {
+  .hikalusnews_detail .news_content .news_title_wrap {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_content .news_title_wrap {
+    width: 90%;
+    padding: 30px 0 25px;
+  }
+}
+
+.hikalusnews_detail .news_content .news_title_wrap .news_title {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_content .news_title_wrap .news_title {
+    font-size: 1.8rem;
+  }
+}
+
+.hikalusnews_detail .news_content .news_title_wrap .news_title_sub {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  color: #959595;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_content .news_title_wrap .news_title_sub {
+    margin-top: 10px;
+  }
+}
+
+.hikalusnews_detail .news_content .news_content_wrap {
+  width: 800px;
+  margin: 40px auto;
+  padding-bottom: 150px;
+  font-size: 1.6rem;
+  line-height: 2.5;
+  text-align: justify;
+  word-break: break-all;
+}
+
+@media screen and (max-width: 1230px) {
+  .hikalusnews_detail .news_content .news_content_wrap {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_content .news_content_wrap {
+    width: 90%;
+    font-size: 1.4rem;
+    line-height: 2;
+    margin-top: 25px;
+    padding-bottom: 50px;
+  }
+}
+
+.hikalusnews_detail .news_content .news_content_wrap * {
+  font-size: inherit;
+  color: inherit;
+}
+
+.hikalusnews_detail .news_content .news_content_wrap img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hikalusnews_detail .news-wrap {
+  width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news-wrap {
+    width: 90%;
+    margin: 0 5%;
+  }
+}
+
+.hikalusnews_detail .news-wrap .news-chi {
+  width: 290px;
+  height: auto;
+  margin-right: 15px;
+  margin-bottom: 30px;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news-wrap .news-chi {
+    margin-right: 0;
+    width: 100%;
+  }
+}
+
+.hikalusnews_detail .news-wrap .news-chi .news-link .leftimgwrap {
+  width: 290px;
+  height: 200px;
+  display: block;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news-wrap .news-chi .news-link .leftimgwrap {
+    width: 100%;
+  }
+}
+
+.hikalusnews_detail .news-wrap .news-chi .news-link .news-detail {
+  height: 60px;
+  padding: 15px;
+  background-color: #fff;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news-wrap .news-chi .news-link .news-detail {
+    height: 60px;
+    padding: 15px;
+    background-color: #fff;
+  }
+}
+
+.hikalusnews_detail .news-wrap .news-chi .news-link .news-detail .day {
+  font-size: 1.2rem;
+}
+
+.hikalusnews_detail .news-wrap .news-chi .news-link .news-detail .news-title {
+  line-height: 24px;
+  margin-top: 10px;
+  font-size: 1.6rem;
+}
+
+.hikalusnews_detail .news-wrap .news-chi:nth-child(3n) {
+  margin-right: 0;
+}
+
+.hikalusnews_detail .categorybar {
+  width: 900px;
+  height: 80px;
+  margin: 60px auto;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+}
+
+@media screen and (max-width: 1000px) {
+  .hikalusnews_detail .categorybar {
+    width: 90%;
+  }
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .categorybar {
+    height: 64px;
+  }
+}
+
+.hikalusnews_detail .categorybar li {
+  margin: auto 30px;
+  margin-left: 0;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .categorybar li {
+    margin: auto 15px;
+    margin-left: 0;
+  }
+}
+
+.hikalusnews_detail .categorybar li:after {
+  content: "";
+  width: 12px;
+  height: 32px;
+  display: inline-block;
+  background: url(../img_news/slash.svg) no-repeat;
+  vertical-align: middle;
+  margin-left: 30px;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .categorybar li:after {
+    width: 10px;
+    height: 27px;
+    margin-left: 15px;
+  }
+}
+
+.hikalusnews_detail .categorybar li:first-child {
+  margin-left: auto;
+}
+
+.hikalusnews_detail .categorybar li:last-child {
+  margin-right: auto;
+}
+
+.hikalusnews_detail .categorybar li:last-child:after {
+  display: none;
+}
+
+.hikalusnews_detail .categorybar a {
+  font-size: 1.8rem;
+  color: #fff;
+  vertical-align: middle;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .categorybar a {
+    font-size: 1.6rem;
+  }
+}
+
+.hikalusnews_detail .news_archive_block {
+  width: 900px;
+  height: 114px;
+  margin: 8px auto 0;
+  background-color: #fff;
+  display: flex;
+  align-items: flex-start;
+}
+
+@media screen and (max-width: 1000px) {
+  .hikalusnews_detail .news_archive_block {
+    width: 90%;
+  }
+}
+
+.hikalusnews_detail .news_archive_block:first-child {
+  margin-top: 0;
+}
+
+.hikalusnews_detail .news_archive_block .leftimgwrap {
+  width: 170px;
+  height: 114px;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_archive_block .leftimgwrap {
+    width: 105px;
+  }
+}
+
+.hikalusnews_detail .news_archive_block .rightblock {
+  width: calc(90% - 170px);
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0 auto;
+}
+
+@media screen and (max-width: 559px) {
+  .hikalusnews_detail .news_archive_block .rightblock {
+    width: calc(90% - 105px);
+  }
+}
+
+.hikalusnews_detail .news_archive_block .rightblock .right_sub {
+  width: 100%;
+  font-size: 1.2rem;
+  color: #959595;
+  margin-top: auto;
+}
+
+.hikalusnews_detail .news_archive_block .rightblock .right_title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  line-height: 1.4;
+  margin: 10px 0 auto;
+}
+
+.indexlink {
+  background-color: #000;
+  margin: 60px auto 0;
+  padding: 25px 60px;
+  display: inline-flex;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media screen and (max-width: 559px) {
+  .indexlink {
+    margin-top: 30px;
+    padding: 20px 60px;
+  }
+}
+
+.indexlink span {
+  font-family: Montserrat-ExtraLightItalic;
+  font-style: italic;
+  font-size: 2.4rem;
+  color: #fff;
+  margin: auto;
+}
+
+@media screen and (max-width: 559px) {
+  .indexlink span {
+    font-size: 1.8rem;
+  }
+}
+
+.totop {
+  width: 100%;
+  height: 135px;
+  background-color: #000;
+  display: flex;
+  margin-top: 180px;
+  position: relative;
+}
+
+@media screen and (max-width: 559px) {
+  .totop {
+    height: 90px;
+    margin-top: 75px;
+  }
+}
+
+.totop span {
+  font-size: 1.6rem;
+  letter-spacing: 0.2em;
+  margin: auto;
+  color: #fff;
+}
+
+@media screen and (max-width: 559px) {
+  .totop span {
+    font-size: 1.3rem;
+  }
+}
+
+.totop span:before {
+  content: "";
+  width: 43px;
+  height: 43px;
+  display: block;
+  margin: 0 auto 15px;
+  background: url(../img_news/arrow.svg) no-repeat;
+}
+
+@media screen and (max-width: 559px) {
+  .totop span:before {
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-position: center center;
+  }
+}
+
+/*# sourceMappingURL=style_news.map */

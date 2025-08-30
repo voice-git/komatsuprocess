@@ -1,0 +1,1433 @@
+@charset 'UTF-8';
+
+
+h1,h2{
+	position: absolute;
+	z-index: 10;
+}
+h2{
+	top: calc(50% - 47px);
+}
+.logo_other{
+	position: absolute;
+	left: 30px;
+	top: 30px;
+}
+.about_top{
+	height: 700px;
+	background: url(../../about_img/img_about.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.company_top{
+	height: 700px;
+	background: url(../../company_img/img_company.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.development_top{
+	height: 700px;
+	background: url(../../development_img/img_develop.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.tecnology_top{
+	height: 700px;
+	background: url(../../tecnology_img/img_tecnology.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.news_top{
+	height: 700px;
+	background: url(../../news_img/img_news.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.contact_top{
+	height: 300px;
+	background: url(../../contact_img/img_contact2.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.print_top{
+	height: 700px;
+	background: url(../../printcutting_img/img_print.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+
+.other_top_inr{
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+}
+.other_top_inr .area{
+	position: absolute;
+	height: 100%;
+	margin-left: 100px;
+	z-index: 10;
+}
+.texture{
+	width: 100%;height: 100%;background:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAYAAACp8Z5+AAAAH0lEQVQYV2NkQAU+jEh8HwYGhi0wATAHJAkSgHNAAgBV7gNRSeLXuAAAAABJRU5ErkJggg==) repeat;z-index: 2
+}
+#content_other{
+	width: 1000px;
+	margin: 60px auto 0;
+}
+.breadcrumb{
+	font-size: 10px;
+	margin-bottom: 10px
+}
+.breadcrumb a{
+	text-decoration: underline;
+}
+.breadcrumb span{
+	margin: 0 7px;
+}
+
+.other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 80px 0 40px;
+}
+.other_section p{
+	font-size: 14px;
+	line-height: 200%;
+	margin-bottom: 40px
+}
+.other_section p.mgb60{margin-bottom: 60px}
+.other_section .touch-caption p{
+	font-size: 14px;
+	line-height: 200%;
+	margin-bottom: 0;
+}
+.other_section p.last{
+	font-size: 14px;
+	line-height: 200%;
+}
+.other_section h3{
+	font-size: 33px;
+	margin-bottom: 25px;
+	line-height: 120%;
+}
+.other_section h4{
+	height: auto;
+	font-size: 23px;
+	line-height: 100%;
+	border-left: solid 4px #bb0000;
+	margin-bottom: 35px;
+	padding-left: 10px;
+	font-weight: normal;
+}
+
+.other_section_inr{
+	margin-bottom: 40px;
+}
+.area_flex{
+	display: flex;
+	align-items: flex-start;
+}
+.area_flex .w480{
+	width: 480px;
+}
+.area_flex02{
+	display: flex;
+	align-items: flex-end;
+}
+.area_flex03{
+	display: flex;
+	align-items: flex-start;
+	margin-top: 50px
+}
+.area_flex03 p{
+	width: 480px;
+	margin-right: 40px;
+}
+.mgl40{
+	margin-left: 40px
+}
+footer{
+	border-top: solid 1px #555;
+	color: #fff;
+	padding-top: 30px;
+	padding-bottom: 30px;
+	font-size: 12px;
+	text-align: center;
+}
+.other_section p.cap_b{
+	margin-top: 10px;
+	font-size: 14px;
+	line-height: 200%;
+}
+.other_section p.cap_t{
+	margin-bottom: 10px;
+	font-size: 14px;
+	line-height: 200%;
+}
+
+
+/*---------------------------------------------------------
+	採用情報
+---------------------------------------------------------*/
+
+body.recruit #sidebar a{
+	color: #fff;
+}
+body.recruit section p{
+	color: #fff;
+	text-align: center;
+	padding: 0 50px
+}
+body.recruit #topnav a{
+	color: #000;
+}
+.recruit_top{
+	height: 700px;
+	background: url(../../recruit_img/img_recruit.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.recruit_btn{
+	display: flex;
+	margin-bottom: 50px;
+}
+.recruit_btn img{
+	margin-left: 4px;
+}
+.recruit_btn img.first{
+	margin-left: 0px;
+}
+.interview01{
+	height: auto;
+	background: url(../../recruit_img/img_recruit01.jpg) no-repeat;
+	border-bottom: none;
+	padding-top: 350px;
+}
+.interview02{
+	height: auto;
+	background: url(../../recruit_img/img_recruit02.jpg) no-repeat;
+	border-bottom: none;
+	padding-top: 350px;
+	margin-bottom: 40px;
+}
+p.interview_q{
+	font-size: 24px;
+	margin-bottom: 5px;
+}
+p.interview_a{
+	font-size: 14px;
+	margin-bottom: 40px;
+}
+.entry{
+	width: 740px;
+	margin: 0 auto;
+	border-bottom: none;
+}
+.entry_table{
+	width: 740px;
+	font-size: 16px;
+	line-height: 200%;
+	text-align: left;
+	color: #000;
+	border-collapse: collapse;
+	border-spacing: 0;
+	margin-bottom: 50px
+}
+.entry_table th{
+	width: 120px;
+	padding: 20px;
+	border-bottom: solid 1px #fff;
+	background-color: #ccc;
+	text-align: center;
+	vertical-align: middle
+}
+.entry_table td{
+	padding: 20px;
+	border-bottom: solid 1px #000;
+	background-color: #fff;
+}
+.entry_table th.first{
+	border-top: solid 1px #fff;
+}
+.entry_table td.first{
+	border-top: solid 1px #000;
+}
+footer.recruit{
+	border-top: solid 1px #555;
+	color: #000;
+	padding-top: 30px;
+	margin-top: 50px;
+	padding-bottom: 50px;
+	font-size: 12px;
+	text-align: center;
+}
+
+
+/*---------------------------------------------------------
+	会社概要
+---------------------------------------------------------*/
+
+body.company .other_section{
+	clear: both;
+	border-bottom: none;
+	padding: 80px 0 0;
+}
+body.company .section_last{
+	padding-bottom: 40px;
+}
+body.company .other_section a{
+	text-decoration: underline;
+}
+.other_section_inr_table{
+	margin-bottom: 40px;
+}
+.other_table{
+	width: 1000px;
+	margin-top: 0;
+	font-size: 13px;
+	line-height: 150%;
+	text-align: left;
+	color: #000;
+	background-color: #eee;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+table.tw500{
+	width: 500px;
+	
+}
+table.tw650{
+	width: 650px;
+	
+}
+.other_table tbody{
+	display: table-row-group;
+}
+.other_table td,.other_table th{
+	padding: 10px;
+	border-bottom: solid 1px #333;
+	border-right:  solid 1px #333;
+}
+.other_table td.noline{
+	border-left: none;
+	border-right: none;
+	background-color: #ccc
+}
+.other_table td.noline2{
+	border-left: solid 1px #333;
+	border-right: none;
+	background-color: #ccc
+}
+.other_table td.noline3{
+	border-left: none;
+	border-right: none;
+	background-color: #000;
+	color: #fff;
+	border-bottom: solid 1px #999;
+}
+.other_table th:first-child{
+	border-left:  solid 1px #333;
+}
+.other_table tr:first-child{
+	border-top: solid 1px #333;
+}
+.other_table .t_center{
+	text-align: center;
+}
+.other_table .t_middle{
+	vertical-align: middle;
+}
+.other_table02{
+	width: 1060px;
+	margin-top: 10px;
+	margin-left: -30px;
+	font-size: 13px;
+	line-height: 150%;
+	text-align: left;
+	color: #fff;
+	border-collapse: separate;
+	border-spacing: 30px 0;
+}
+.other_table02 tbody{
+	display: table-row-group;
+}
+.other_table02 td{
+	padding: 15px 0 15px;
+	border-bottom: solid 1px #fff;
+}
+.other_table02 td.top{
+	border-top: solid 1px #fff;
+}
+.other_table02 td.right{
+	text-align: right
+}
+.mgl20{
+	margin-left: 20px;
+}
+.mgt20{
+	margin-top: 20px
+}
+
+/*---------------------------------------------------------
+	技術開発
+---------------------------------------------------------*/
+
+body.development .other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 80px 0 40px;
+}
+body.development .other_section a{
+	text-decoration: underline;
+}
+body.development .red{
+	width: 100%;
+	background-color: #bb0000;
+}
+body.development .red p{
+	padding: 5px 10px 5px;
+	margin: 0 0 5px
+}
+body.development .red .rlast{
+	margin: 0 0 20px
+}
+.other_table03{
+	width: 1000px;
+	margin-top: 10px;
+	font-size: 13px;
+	line-height: 150%;
+	text-align: left;
+	color: #000;
+	background-color: #eee;
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+.other_table03 tbody{
+	display: table-row-group;
+}
+.other_table03 td{
+	padding: 15px 0 15px;
+	border-bottom: solid 1px #333;
+}
+.other_table03 td.top{
+	border-top: solid 1px #333;
+}
+.other_table03 td.topg{
+	border-top: solid 1px #333;
+	background-color: #ccc;
+}
+.other_table03 td.right{
+	text-align: right
+}
+.other_table03 .t_center{
+	text-align: center;
+}
+.other_table03 .t_left{
+	padding-left: 20px;
+}
+.other_table03 td.no_bd{
+	border-bottom: none;
+}
+
+
+/*---------------------------------------------------------
+	再帰性反射・蓄光について
+---------------------------------------------------------*/
+
+body.tecnology .grayback{
+	background-color: #1a1a1a;
+}
+body.tecnology .grayback p{
+	font-size: 18px;
+	padding: 10px;
+	margin-bottom: 30px;
+}
+
+.other_section_inr_tabletop{
+	margin-bottom: 0;
+}
+.other_section_inr_tabletop .tabletop{
+	border-top: solid 1px #fff;
+}
+.other_section_inr_tabletop .tabletop p{
+	font-size: 22px;
+	margin-bottom: 10px;
+	padding: 10px 0 0;
+}
+
+
+/*---------------------------------------------------------
+	ニュース
+---------------------------------------------------------*/
+
+body.news #content_other{
+	width: 1000px;
+	margin: 30px auto 0;
+}
+body.news .other_section_inr{
+	width: 1000px;
+	display: flex;
+}
+.other_section_news{
+	width: 100%;
+	height: auto;
+	padding-bottom: 20px;
+	border-bottom: solid 0.5px #aaa;
+}
+.other_section_news .news_area{
+	width: 1000px;
+	margin: 0 auto;
+	display: flex;
+}
+.other_section_news .news_area p{
+	padding-top: 70px;
+	font-size: 16px
+}
+.newslist{
+	width: 200px;
+	margin-left: 50px
+}
+.newstitle{
+	line-height: 150%;
+	width: 750px;
+}
+.news_category{
+	width: 140px;
+	margin: 0 auto
+}
+.news_category div{
+	margin-top: 10px;
+}
+.news_category img{
+	display: block;
+	margin: 0 auto;
+}
+.news_category .news_left{
+	float: left;
+	border: solid 1px #fff;
+	font-size: 14px;
+	padding: 5px;
+	
+}
+body.news h3{
+	font-size: 24px;
+}
+body.news .area_newsleft{
+	width: 750px
+}
+body.news .area_newsleft p{
+	line-height: 300%;
+	margin-bottom: 10px;
+}
+body.news .area_newsleft a p:hover{
+	cursor: pointer;
+	filter: alpha(opacity=70);
+	opacity: 0.7;
+}
+
+body.news .area_newsright{
+	width: 200px;
+	margin-left: 50px
+}
+body.news .area_newsright img{
+	margin-bottom: 10px;
+}
+body.news .area_newsright li{
+	font-size: 14px;
+	line-height: 200%
+}
+body.news .other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 60px 0 40px;
+}
+
+
+
+
+/*---------------------------------------------------------
+	お問い合わせ
+---------------------------------------------------------*/
+
+body.contact .other_section{
+	clear: both;
+	border-bottom: solid 1px #fff;
+	padding: 30px 0 30px;
+}
+.other_section p.form_p{
+	font-size: 14px;
+	line-height: 150%;
+	margin-bottom: 5px;
+}
+.other_section p.first{
+	margin-top: 40px;
+}
+.other_section p.contact_center{
+	text-align: center;
+	font-size: 16px;
+	line-height: 250%;
+}
+.other_section p.last{
+	font-size: 14px;
+	line-height: 200%;
+}
+.form_text input{
+	width: 600px;
+	height: 40px;
+	font-size: 18px;
+	margin-right: 20px;
+}
+.form_text textarea{
+	width: 880px;
+	font-size: 18px;
+	padding: 10px;
+}
+.form_privacy{
+	width: 840px;
+	height: 185px;
+	overflow: scroll;
+	background-color: #fff;
+	padding: 30px;
+}
+.form_privacy p{
+	color: #000;
+	letter-spacing: 0.1em;
+	margin-bottom: 0;
+}
+.form_privacy .privacy_line{
+	border-bottom: solid 1px #000;
+	padding-bottom: 5px;
+	margin-bottom: 10px;
+}
+.form_block{
+	width: 900px;
+	margin: 0 auto;
+}
+.form_contact{
+	margin-bottom: 40px
+}
+.form_contact p{
+	display: inline;
+}
+.form_contact input{
+	margin-right: 5px;
+}
+.form_contact .mgr45{
+	margin-right: 45px;
+}
+.form_contact .demand{
+	margin-right: 150px
+}
+.sent{
+	margin-top: 40px;
+	text-align: center;
+}
+.sent button{
+	border: none;
+	cursor: pointer;
+	margin-right: 5px
+}
+.color-red{
+	color: #bb0000;
+}
+.wpcf7-radio .first{
+	margin-right: 45px;
+}
+.wpcf7-not-valid-tip{
+	color: #bb0000;
+}
+.wpcf7-validation-errors{
+	color: #bb0000;
+}
+.screen-reader-response{
+	display: none;
+	color: #bb0000;
+	line-height: 150%;
+}
+.screen-reader-response ul{
+	list-style: none;
+}
+.wpcf7-submit{
+	border: none;
+	width: 189px;
+	height: 50px;
+	background-image: url(../../contact_img/btn_contact02.jpg);
+	background-position: center;
+	background-size: 100%;
+}
+.wpcf7-reset{
+	border: none;
+	width: 189px;
+	height: 50px;
+	background-image: url(../../contact_img/btn_contact01.jpg);
+	background-position: center;
+	background-size: 100%;
+}
+.wpcf7-submit:hover,.wpcf7-reset:hover{
+	cursor: pointer;
+	filter: alpha(opacity=70);
+	opacity: 0.7;
+}
+
+
+
+/*---------------------------------------------------------
+	印刷カッティング
+---------------------------------------------------------*/
+
+.flow_left{
+	width: 480px;
+	margin-right: 40px;
+	margin-top: 20px;
+}
+
+.flow_right{
+	width: 480px;
+	margin-top: 20px;
+}
+
+.flow_box{
+	width: 100%;
+	text-align: center;
+}
+.flow_box span{
+	display: block;
+	margin-bottom: 10px;
+}
+.flow_box2{
+	width: 100%;
+	border-bottom: solid 1px #fff;
+	border-top: solid 1px #fff;
+	margin-bottom: 10px;
+}
+.flow_box2 p{
+	height: 70px;
+	line-height: 70px;
+	margin-bottom: 0;
+	padding: 0
+}
+.flow_box3{
+	width: 100%;
+	border-bottom: solid 1px #fff;
+	border-top: solid 1px #fff;
+	margin-bottom: 10px;
+}
+.flow_box3 p{
+	height: 55px;
+	line-height: 70px;
+	margin-bottom: 0;
+	padding: 0
+}
+.flow_box3 p.flow_black{
+	width: 330px;
+	height: auto;
+	margin: 0 auto 20px;
+	line-height: 160%;
+	background-color: #333;
+}
+h5{
+	font-size: 22px;
+	margin-bottom: 30px;
+}
+.flow_black2{
+	height: auto;
+	margin: 0 auto 20px;
+	padding: 5px 10px;
+	background-color: #333;
+}
+.flow_red{
+	width: 100%;
+	display: inline;
+	height: auto;
+	margin: 0 auto 20px;
+	padding: 5px 10px;
+	background-color: #bb0000;
+}
+.flow_red_box{
+	width: 480px;
+	height: 95px;
+	padding: 15px;
+	background-color: #bb0000;
+	margin-bottom: 28px !important
+}
+.flow_text_red{
+	background-color: #bb0000;
+	padding: 5px;
+}
+.mgl35em{
+	margin-left: 3.5em;
+}
+.mgl5em{
+	margin-left: 5em;
+}
+
+
+
+/*---------------------------------------------------------
+	追加フィールド用
+---------------------------------------------------------*/
+
+.flex_left{
+	width: 480px;
+	margin-right: 40px;
+	margin-top: 20px;
+}
+
+.flex_right{
+	width: 480px;
+	margin-top: 20px;
+}
+.other_section_inr .left40{
+	margin-left: 40px;
+}
+
+
+
+
+/*---------------------------------------------------------
+	スマホ対応
+---------------------------------------------------------*/
+
+#top_main_sp{
+	display: none;
+}
+.sparea{
+	display: none;
+}
+.interview01sp{
+	display: none;
+}
+.interview02sp{
+	display: none;
+}
+.touch-caption{
+	display: none;
+}
+.sp_block02{
+	display: none
+}
+.sp_none02{
+	display: block
+}
+.inr_sp_none{
+	display: block;
+}
+
+
+@media screen and (max-width: 1024px) {
+
+.sp_block02{
+	display: block
+}
+.sp_none02{
+	display: none
+}
+.inr_sp_none{
+	display: none;
+}
+h1,h2{
+	position: relative;
+	z-index: 10;
+}
+.other_section h3{
+	font-size: 28px;
+	margin-bottom: 20px;
+	line-height: 120%;
+}
+.other_section h4{
+	height: auto;
+	font-size: 23px;
+	line-height: 120%;
+	border-left: solid 4px #bb0000;
+	margin-bottom: 35px;
+	padding-left: 10px;
+	font-weight: normal;
+}
+h5{
+	font-size: 20px;
+	margin-bottom: 30px;
+	line-height: 120%;
+}
+.other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 40px 0 40px;
+}
+.other_section_inr{
+	margin-bottom: 10px;
+}
+body.company .other_section{
+	clear: both;
+	border-bottom: none;
+	padding: 20px 0 0;
+}
+body.development .other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 40px 0 40px;
+}
+
+#content_other{
+	width: 700px;
+	margin: 30px auto 0;
+	padding: 0 15px;
+}
+img{max-width: 100%}
+
+.other_table02{
+	width: 100%;
+	font-size: 14px;
+}
+.other_table03{
+	width: 100%;
+	font-size: 14px;
+}
+.other_table03 .tw200{
+	padding-left: 10px
+}
+.other_section_inr_table{
+	width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+	overflow-x: auto;
+	-webkit-overflow-scrolling: touch;
+	min-height:0.01%;
+	margin-bottom: 40px;
+}
+.area_flex{
+	display: block;
+	align-items: flex-start;
+	margin-bottom: 50px;
+}
+.area_flex .w480{
+	width: 100%;
+}
+.area_flex .mgb20{
+	margin-bottom: 20px
+}
+.area_flex .mgl40{
+	margin-left: 0
+}
+.area_flex02{
+	display: block;
+	align-items: flex-end;
+	margin-bottom: 50px;
+}
+.flow_red_box{
+	width: 100%;
+	height: auto;
+	padding: 15px;
+	background-color: #bb0000;
+	margin-bottom: 28px !important
+}
+.flow_left{
+	width: 100%;
+	margin-right: 40px;
+	margin-top: 20px;
+}
+
+.flow_right{
+	width: 100%;
+	margin-top: 20px;
+}
+.area_flex03{
+	display: block;
+	align-items: flex-start;
+	margin-top: 50px;
+	margin-bottom: 50px;
+}
+.area_flex03 p{
+	width: 100%;
+	margin-right: 40px;
+}
+
+.other_section_inr_table>.SCROLL {margin-bottom: 0}
+ 
+.other_section_inr_table>.SCROLL>thead>tr>th,
+.other_section_inr_table>.SCROLL>tbody>tr>th,
+.other_section_inr_table>.SCROLL>tfoot>tr>th,
+.other_section_inr_table>.SCROLL>thead>tr>td,
+.other_section_inr_table>.SCROLL>tbody>tr>td,
+.other_section_inr_table>.SCROLL>tfoot>tr>td{
+	white-space: nowrap
+}
+.touch-caption{
+	width: 100%;
+	display: inline-block;
+	font-weight: normal;
+	font-size:12px;
+	text-align: center;
+	margin: 20px 0 0px 0;
+	color: #ffffff;
+	background-color: #666;
+	padding: 5px;
+	/* 角丸 
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px; */
+}
+.other_section .touch-caption p{
+	font-size: 12px;
+	line-height: 200%;
+	margin-bottom: 0;
+}
+
+
+/*---------------------------------------------------------
+	採用情報
+---------------------------------------------------------*/
+
+.interview01{
+	height: auto;
+	background: none;
+	border-bottom: none;
+	padding-top: 0;
+}
+.interview02{
+	height: auto;
+	background: none;
+	border-bottom: none;
+	padding-top: 0;
+	margin-bottom: 40px;
+}
+.interview01sp{
+	display: block;
+	margin-bottom: 30px
+}
+.interview02sp{
+	display: block;
+	margin-bottom: 30px
+}
+body.recruit section p{
+	color: #000;
+	text-align: left;
+	padding: 0 0
+}
+body.recruit .other_section{
+	padding: 0 0 0;
+}
+body.recruit .other_section p{
+/* 	margin-bottom: 0 */
+}
+p.interview_q{
+	font-size: 20px;
+	line-height: 150%;
+	margin-bottom: 5px;
+}
+p.interview_a{
+	font-size: 12px;
+	margin-bottom: 30px;
+}
+.entry{
+	width: 100%;
+}
+.entry_table{
+	width: 100%;
+}
+.entrybtn{
+	display: block;
+	margin: 0 auto;
+}
+
+
+/*---------------------------------------------------------
+	お問い合わせ
+---------------------------------------------------------*/
+
+body.contact .other_section{
+	clear: both;
+	border-bottom: solid 1px #fff;
+	padding: 10px 0 10px;
+}
+.other_section p.contact_center{
+	text-align: center;
+	font-size: 12px;
+	line-height: 250%;
+}
+.form_text input{
+	width: 100%;
+	height: 40px;
+	font-size: 18px;
+	margin-right: 0;
+}
+.form_text textarea{
+	width: 100%;
+	font-size: 18px;
+	padding: 10px;
+}
+.form_privacy{
+	width: 100%;
+	height: 185px;
+	overflow: scroll;
+	background-color: #fff;
+	padding: 10px;
+}
+.form_block{
+	width: 100%;
+}
+.form_contact{
+	margin-bottom: 40px
+}
+.sent button{
+	border: none;
+	cursor: pointer;
+	margin-bottom: 20px
+}
+
+
+/*---------------------------------------------------------
+	ニュース
+---------------------------------------------------------*/
+
+body.news #content_other{
+	width: 100%;
+	margin: 30px auto 0;
+	padding: 0 0
+}
+body.news .other_section{
+	clear: both;
+	border-bottom: solid 1px #555;
+	padding: 20px 0 40px;
+	margin-left: 20px
+}
+body.news .other_section_inr{
+	width: 100%;
+	display: flex;
+}
+.other_section_news{
+	width: 100%;
+	height: auto;
+	padding-bottom: 20px;
+	border-bottom: solid 1px #aaa;
+}
+.other_section_news .news_area{
+	width: 100%;
+	margin: 0 auto;
+	display: flex;
+	padding: 0 0
+}
+.other_section_news .news_area p{
+	padding-top: 30px;
+	font-size: 16px;
+	margin-left: 20px
+}
+.newslist{
+	width: 200px;
+	margin-left: 0;
+	margin-top: 60px
+}
+.newstitle{
+	line-height: 150%;
+	width: 750px;
+}
+.news_category{
+	width: 140px;
+	margin: 0 auto
+}
+.news_category div{
+	margin-top: 10px;
+}
+.news_category img{
+	display: block;
+	margin: 0 auto;
+}
+.news_category .news_left{
+	float: left;
+	border: solid 1px #fff;
+	font-size: 14px;
+	padding: 5px;
+	
+}
+body.news h3{
+	font-size: 24px;
+	line-height: 150%
+}
+.about h3{
+	font-size: 21px;
+}
+
+body.news .area_newsleft{
+	width: 750px
+}
+body.news .area_newsleft p{
+	line-height: 300%;
+}
+body.news .area_newsright{
+	width: 200px;
+	margin-left: 0
+}
+body.news .area_newsright .online{
+	display: block;
+	width: 95px;
+}
+
+
+/*---------------------------------------------------------
+	印刷カッティング
+---------------------------------------------------------*/
+
+.print p{
+	text-align: justify;
+}
+
+
+
+/*---------------------------------------------------------
+	追加フィールド用
+---------------------------------------------------------*/
+
+.flex_left{
+	width: 100%;
+	margin-right: 40px;
+	margin-top: 20px;
+}
+
+.flex_right{
+	width: 100%;
+	margin-top: 20px;
+}
+.other_section_inr .left40{
+	margin-left: 0;
+	margin-top: 40px;
+}
+
+}
+
+@media screen and (max-width: 1024px) and (min-width: 750px) {
+}
+
+@media screen and (max-width: 750px) {
+
+.logo_other{
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 57%;
+}
+.about_top{
+	height: 300px;
+	background: url(../../about_img/img_about.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.company_top{
+	height: 300px;
+	background: url(../../company_img/img_company.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.development_top{
+	height: 300px;
+	background: url(../../development_img/img_develop.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.tecnology_top{
+	height: 300px;
+	background: url(../../tecnology_img/img_tecnology.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.news_top{
+	height: 300px;
+	background: url(../../news_img/img_news.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.contact_top{
+	height: 300px;
+	background: url(../../contact_img/img_contact.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.print_top{
+	height: 300px;
+	background: url(../../printcutting_img/img_print.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.other_top_inr .area{
+	width: 50%;
+	position: absolute;
+	height: 100%;
+	margin-left: 20px;
+	z-index: 10;
+}
+h2{
+	top: calc(50% - 10px);
+}
+img{
+	max-height: 50px;
+	width: auto;
+}
+h2 img{
+	max-width: none !important;
+}
+#content_other{
+	width: 100%;
+	margin: 30px auto 0;
+	padding: 0 15px;
+}
+
+.other_top_inr .area h2 img{
+	max-width: none;
+}
+
+
+/*---------------------------------------------------------
+	採用情報
+---------------------------------------------------------*/
+
+.recruit_top{
+	height: 300px;
+	background: url(../../recruit_img/img_recruit.jpg) center no-repeat;
+	background-size: cover;
+	margin: 0;
+	z-index: -999;
+}
+.recruit_btn{
+	display: none;
+}
+.recruit_btn_sp{
+	display: block;
+	margin-bottom: 20px;
+	text-align: center;
+}
+.recruit_btn_sp img{
+	margin-left: 0;
+	margin-bottom: 10px;
+	width: 100%;
+}
+.recruit_btn_sp img.first{
+	margin-left: 0px;
+}
+.entry{
+	width: 100%;
+	margin: 0 auto;
+	border-bottom: none;
+}
+.entry_table{
+	width: 100%;
+	font-size: 16px;
+	line-height: 150%;
+	text-align: left;
+	color: #000;
+	border-collapse: collapse;
+	border-spacing: 0;
+	margin-bottom: 10px
+}
+.entry_table th{
+	width: 100%;
+	padding: 5px;
+	border-bottom: none;
+	background-color: #ccc;
+	text-align: center;
+	vertical-align: middle;
+	display: block;
+}
+.entry_table td{
+	padding: 10px 5px 25px;
+	border-bottom: none;
+	background-color: #fff;
+	display: block;
+}
+.entry_table th.first{
+	border-top: none;
+}
+.entry_table td.first{
+	border-top: none;
+}
+.entrybtnsp{
+	display: block;
+	margin: 0 auto;
+}
+
+
+
+/*---------------------------------------------------------
+	再帰性反射・蓄光について
+---------------------------------------------------------*/
+
+.other_section_inr_tabletop .tabletop p{
+	font-size: 18px;
+	margin-bottom: 10px;
+	padding: 10px 0 0;
+}
+
+
+/*---------------------------------------------------------
+	印刷カッティング
+---------------------------------------------------------*/
+
+.mgl35em{
+	margin-left: 0;
+}
+.mgl5em{
+	margin-left: 0;
+}
+
+
+
+.wpcf7-submit{
+	display: block;
+	margin: 0 auto;
+}
+.wpcf7-reset{
+	display: block;
+	margin: 0 auto 30px;
+}
+
+}
+
+@media screen and (max-width: 413px) {
+.logo_other{
+	position: absolute;
+	left: 15px;
+	top: 15px;
+	width: 29%;
+}
+}
+
+
+
+/*---------------------------------------------------------
+	SNSボタン
+---------------------------------------------------------*/
+
+.snswrap{
+	width: 100%;
+	display: flex;
+	padding-bottom: 30px;
+}
+.snswrap .fb-share-button{
+	margin: 0;
+	margin-left: auto;
+}
+.snswrap .twitter-share-button{
+	margin: 0 10px;
+}
+.snswrap .hatena-bookmark-button-frame{
+	margin: 0;
+	margin-right: auto;
+}
+@media screen and (max-width: 750px) {
+.snswrap{
+	padding-bottom: 150px;
+}
+}
