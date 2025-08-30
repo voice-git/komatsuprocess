@@ -1,0 +1,17 @@
+/**-----
+共通変数
+再利用性が低いものは直接 style に記載する
+--------*/
+
+//PC版メインコンテンツの左右のスペース
+$main-space1: 15%;
+$main-space2: 10%;
+
+//ブレークポイント(タブレット)
+$l-break-point: 980px;
+
+//ブレークポイント(SP)
+$m-break-point: 450px;
+
+//文字シャドウ
+$shadow-load-seconds: .5s;
